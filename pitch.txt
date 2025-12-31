@@ -1,0 +1,39 @@
+APRESENTAÇÃO DO SISTEMA INTEGRALIS
+
+1. O QUE É O SISTEMA
+   O Integralis é uma ferramenta completa de gestão feita sob medida para a sua Clínica de Yoga. O objetivo principal é substituir planilhas e anotações manuais por um sistema organizado, seguro e fácil de usar, permitindo que você foca no que realmente importa: seus alunos e o ensino do Yoga.
+
+   Ele centraliza todas as informações do estúdio em um só lugar, acessível pelo computador, garantindo que você tenha controle total sobre quem entra, quem sai e como está a saúde financeira do seu negócio.
+
+2. O QUE O SISTEMA JÁ FAZ (HOJE)
+   O sistema já está operacional com as funções essenciais para o dia a dia administrativo:
+
+   * Organização de Alunos:
+     - Ficha completa de cada aluno em um clique.
+     - Histórico de quando o aluno entrou e qual plano ele contratou.
+     - Facilidade para "ativar" ou "desativar" alunos que pararam de frequentar.
+
+   * Controle de Planos e Preços:
+     - Você cria seus pacotes (Mensal, Trimestral, Anual) e define os valores.
+     - O sistema calcula automaticamente quanto cada aluno deve pagar com base no plano escolhido.
+
+   * Gestão Financeira (Mensalidades):
+     - O sistema gera as cobranças automaticamente todo mês.
+     - Painel claro mostrando: Quem já pagou? Quem está atrasado? Quem vence hoje?
+     - Fim da dúvida: "Será que fulano já pagou esse mês?".
+
+   * Visão Geral do Negócio (Dashboard):
+     - Um painel inicial que mostra, logo de cara, os números mais importantes: quantos alunos ativos você tem e alertas de pagamentos pendentes.
+
+3. O QUE FALTA FAZER (PRÓXIMOS PASSOS)
+   Para que o sistema trabalhe 100% sozinho na parte financeira, eliminando qualquer tarefa manual sua, falta implementar a "Automação Bancária".
+
+   * PAGAMENTO AUTOMÁTICO (O Grande Diferencial):
+     - Hoje: O sistema diz que o aluno deve R$ 100,00. O aluno te faz um PIX normal. Você olha o extrato do banco, confirma que caiu, volta no sistema e marca "Pago" manualmente.
+     - O que vamos fazer: O sistema vai gerar um código PIX ou cobrar o Cartão de Crédito do aluno. Assim que o pagamento for feito, o banco avisa o sistema e ele dá baixa sozinho. 
+     
+     Benefício: Você nunca mais precisará conferir comprovantes ou extratos bancários para saber se uma mensalidade foi paga. O sistema fará essa conciliação automaticamente, 24 horas por dia.
+
+   * Sugestões Futuras:
+     - Envio automático de lembretes de cobrança por E-mail ou WhatsApp (para reduzir a inadimplência sem desgaste pessoal).
+     - Agendamento de aulas (caso os alunos precisem reservar horários específicos).
